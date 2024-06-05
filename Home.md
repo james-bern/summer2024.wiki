@@ -1,4 +1,6 @@
 Projects
+- Onboarding
+  - Make a box using calipers, Conversation, Bambu Studio
 - Conversation Development
   - (Jim) alpha
   - `MouseEvent::Library`, `state.library`, `ClickMode::Stamp`
