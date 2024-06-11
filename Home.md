@@ -1,3 +1,7 @@
+### june 11, 2024
+
+--- 
+
 Projects
 - Onboarding
   - Make a box using calipers, Conversation, Bambu Studio
