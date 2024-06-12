@@ -5,7 +5,7 @@
 - set up computer to compile C++
 - (may can teach this) design and 3D-print your name using LAYOUT and the old version of conversation already on the lab computers
 - **reading**
-  - [grugbrain.dev](grugbrain.dev)
+  - [grugbrain.dev](http://grugbrain.dev)
   - [robotic graphics](https://www.computer.org/csdl/pds/api/csdl/proceedings/download-article/12OmNvDI3Y8/pdf)
   - [openscad tutorial](https://www.youtube.com/watch?v=oTCu2hCuqfg)
   - [tinkercad tutorial](https://learn.sparkfun.com/tutorials/getting-started-with-3d-printing-using-tinkercad/all)
