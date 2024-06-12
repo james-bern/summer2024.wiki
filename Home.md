@@ -7,8 +7,9 @@
 - **reading**
   - [grugbrain.dev](grugbrain.dev)
   - [robotic graphics](https://www.computer.org/csdl/pds/api/csdl/proceedings/download-article/12OmNvDI3Y8/pdf)
-  - [2018 shapr promo](https://www.youtube.com/watch?v=kMi_0HXXaTE)
   - [openscad tutorial](https://www.youtube.com/watch?v=oTCu2hCuqfg)
+  - [tinkercad tutorial](https://learn.sparkfun.com/tutorials/getting-started-with-3d-printing-using-tinkercad/all)
 
 
 ### week 1: how to prototype graphics in C/C++
+  - [2018 shapr promo](https://www.youtube.com/watch?v=kMi_0HXXaTE)
