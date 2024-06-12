@@ -7,5 +7,8 @@
 - **reading**
   - [grugbrain.dev](grugbrain.dev)
   - [robotic graphics](https://www.computer.org/csdl/pds/api/csdl/proceedings/download-article/12OmNvDI3Y8/pdf)
+  - [2018 shapr promo](https://www.youtube.com/watch?v=kMi_0HXXaTE)
+  - [openscad tutorial](https://www.youtube.com/watch?v=oTCu2hCuqfg)
 
-### week 1 (lecture): how to prototype in C/C++
+
+### week 1: how to prototype graphics in C/C++
