@@ -3,7 +3,7 @@
 - clean desks (anything from last class goes by the fridge, we’ll cart it away to my office)
 - clean computer (move all files into a folder on the Desktop called fall2024)
 - set up computer to compile C++
-- (may can teach this) 3D-print a simple part from your computer
+- (may can teach this) design and 3D-print your name using LAYOUT and the old version of conversation already on the lab computers
 - **reading**
   - [grugbrain.dev](grugbrain.dev)
   - [robotic graphics](https://www.computer.org/csdl/pds/api/csdl/proceedings/download-article/12OmNvDI3Y8/pdf)
