@@ -1,7 +1,7 @@
 ### week 0: setting up a workspace
 - be assigned to a desk (4 newer students at main desks—emma and karolina on one side, nathan and henok on other), carl at floater desk by jim, may at long desk on left wall)
 - clean desks (anything from last class goes by the fridge, we’ll cart it away to my office)
-- clean computer (move all files into a folder on the Desktop called fall2024)
+- (4 newer students) clean computer (move all files into a folder on the Desktop called fall2024)
 - set up computer to compile C++
 - 3D-print from computer
 - **reading**
