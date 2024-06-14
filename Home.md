@@ -1,3 +1,7 @@
+### todo
+- jim: finish lab cleanup (inc waterjet); order more markers; start a social calendar (juggling), start creating/documenting "summer2024.cpp
+
+
 ### week 0: setting up a workspace
 - be assigned to a desk (4 newer students at main desks, carl at floater desk by jim, may at long desk on left wall)
 - clean desks (anything from last class goes by the fridge, we’ll cart it away to my office)
